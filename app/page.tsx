@@ -720,6 +720,19 @@ export default function Page() {
   </div>
 </div>
 
+<div className="flex items-start gap-4">
+  <div className="rounded-2xl border border-white/10 bg-black/30 p-3 text-cyan-300">
+    <MapPinned className="h-5 w-5" />
+  </div>
+  <div>
+    <p className="text-sm text-white/45">Adresse</p>
+    <p className="text-white/85">
+      Villa 327, Rue SC-05<br />
+      Sacré-Cœur 2, Dakar, Sénégal
+    </p>
+  </div>
+</div>
+
                 <div className="flex items-start gap-4">
                   <div className="rounded-2xl border border-white/10 bg-black/30 p-3 text-cyan-300">
                     <MapPinned className="h-5 w-5" />
@@ -755,6 +768,22 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+<div className="text-center py-12">
+  <h2 className="text-3xl font-semibold">Notre localisation</h2>
+</div>
+
+
+      <section className="w-full">
+  <div className="w-full h-[500px] md:h-[600px]">
+    <iframe
+      src="https://maps.google.com/maps?q=Sacré-Cœur%202,%20Dakar,%20Sénégal&t=&z=15&ie=UTF8&iwloc=&output=embed"
+      className="w-full h-full border-0"
+      loading="lazy"
+      referrerPolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+</section>
 
       <footer className="border-t border-white/10 bg-black/35">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6 py-10 lg:flex-row lg:items-center lg:justify-between lg:px-8">

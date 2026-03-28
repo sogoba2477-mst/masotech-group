@@ -15,6 +15,11 @@ export const metadata: Metadata = {
   },
   description:
     "Entreprise d’ingénierie, construction, gestion de projets, énergies renouvelables et QHSE.",
+  icons: {
+    icon: "/masotechgroup.ico",
+    shortcut: "/masotechgroup.ico",
+    apple: "/masotechgroup.ico",
+  },
 };
 
 export default function RootLayout({
